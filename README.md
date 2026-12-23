@@ -10,6 +10,10 @@ FitGym is an Arabic-first Android fitness app built with **Kotlin** and **Jetpac
 - **applicationId:** `com.ebrahemelmetwaly.fitgym`
 - **Minimum Android version:** API 24 (target API 36)
 
+## Download
+
+📱 **[Download FitGym APK](https://github.com/ebrahemelmetwaly/FitGym/releases/latest/download/FitGym.apk)** — install it on an Android phone (API 24+) to try the app. If Android asks, allow installs from your browser.
+
 ## Demo
 
 ▶️ Watch the FitGym demo video — a one-minute walkthrough of the app: home and plans, muscle groups and exercises, today's workout with the rest timer, statistics, history, favorites, and profile.
