@@ -13,7 +13,13 @@ FitGym is an Arabic-first Android fitness app built with **Kotlin** and **Jetpac
 
 ## Screenshots
 
-Screenshots of the home, exercises, exercise details, today's workout, and statistics screens will be added here.
+| Splash | Home | Muscle groups |
+| --- | --- | --- |
+| <img src="docs/screenshots/01-splash.png" width="220" alt="FitGym splash screen"> | <img src="docs/screenshots/02-home.png" width="220" alt="FitGym home screen with weekly summary and plans"> | <img src="docs/screenshots/03-muscles.png" width="220" alt="FitGym muscle groups screen"> |
+
+| Exercise library | Today's workout | Profile |
+| --- | --- | --- |
+| <img src="docs/screenshots/04-exercises-chest.png" width="220" alt="FitGym chest exercises"> | <img src="docs/screenshots/05-workout-today.png" width="220" alt="FitGym today's workout screen"> | <img src="docs/screenshots/06-profile.png" width="220" alt="FitGym profile screen"> |
 
 ## Navigation
 
