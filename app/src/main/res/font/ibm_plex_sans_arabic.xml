@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  IBM Plex Sans Arabic (real font files in this folder).
+  Source: google/fonts repository, ofl/ibmplexsansarabic/
+          https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic
+  License: SIL Open Font License 1.1 (Copyright IBM Corp., Reserved Font
+           Name "Plex"). The OFL allows bundling/redistribution with apps.
+  Weights bundled: Regular 400, Medium 500, SemiBold 600, Bold 700.
+  Reference from Compose/XML as @font/ibm_plex_sans_arabic.
+-->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android">
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        android:font="@font/ibm_plex_sans_arabic_regular" />
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="500"
+        android:font="@font/ibm_plex_sans_arabic_medium" />
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="600"
+        android:font="@font/ibm_plex_sans_arabic_semibold" />
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        android:font="@font/ibm_plex_sans_arabic_bold" />
+</font-family>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto Backup rules for Android 11 (API 30) and lower, referenced by
+  android:fullBackupContent in the manifest. On Android 12+ (API 31+)
+  data_extraction_rules.xml is used instead.
+
+  The app's only persisted data is its SharedPreferences file
+  "fitgym_prefs" (plan/day selection, workout progress and history),
+  so that is the only thing included in the backup. With an explicit
+  <include>, anything not listed is not backed up.
+  See https://developer.android.com/guide/topics/data/autobackup
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="fitgym_prefs.xml" />
+</full-backup-content>
