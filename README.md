@@ -12,9 +12,9 @@ FitGym is an Arabic-first Android fitness app built with **Kotlin** and **Jetpac
 
 ## Demo
 
-▶️ **[Watch the FitGym demo video](docs/fitgym-demo.mp4)** — a one-minute walkthrough of the app: home and plans, muscle groups and exercises, today's workout with the rest timer, statistics, history, favorites, and profile.
+▶️ Watch the FitGym demo video — a one-minute walkthrough of the app: home and plans, muscle groups and exercises, today's workout with the rest timer, statistics, history, favorites, and profile.
 
-[![Watch the FitGym demo](docs/screenshots/02-home.png)](docs/fitgym-demo.mp4)
+https://github.com/user-attachments/assets/62c1d6e4-7923-4de5-b7fc-35fd0bda2d2d
 
 ## Screenshots
 
