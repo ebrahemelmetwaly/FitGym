@@ -1,10 +1,19 @@
 # FitGym v3.0
 
+[![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Android API 24+](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Version 3.0](https://img.shields.io/badge/version-3.0-FFC400)](https://github.com/ebrahemelmetwaly/FitGym)
+
 FitGym is an Arabic-first Android fitness app built with **Kotlin** and **Jetpack Compose** (Material 3, dark theme, RTL). It has a 48-exercise library across 6 muscle groups, 5 ready-made training plans with their own training days, a customizable "today's workout" with sets/reps/weights and a rest timer, statistics, full session history, favorites, a profile/settings screen, workout reminders, and JSON backup export/import. Everything is stored locally on the device — no account and no server.
 
 - **Version:** 3.0 (versionCode 3)
 - **applicationId:** `com.ebrahemelmetwaly.fitgym`
 - **Minimum Android version:** API 24 (target API 36)
+
+## Screenshots
+
+Screenshots of the home, exercises, exercise details, today's workout, and statistics screens will be added here.
 
 ## Navigation
 
@@ -27,7 +36,7 @@ Exercise lists and exercise details open on top of these destinations.
 - **48 exercises**, 8 for each of the **6 muscle groups**: صدر (chest), ظهر (back), رجل (legs), كتف (shoulders), ذراع (arms), كور (core).
 - Each exercise has an Arabic and English name, equipment, difficulty level, set count and rep range, performance steps, common mistakes, and a safety tip.
 - Search matches Arabic name, English name, equipment, and muscle, with Arabic-aware normalization (ة/ه, ي/ى, hamza forms, diacritics and tatweel are unified), plus filters by muscle group, equipment, and difficulty, a favorites-only view, and a live result count.
-- **Images:** every exercise, every muscle group, and the two body figures on the muscles screen — labelled **«الجزء الأمامي»** (front) and **«الجزء الخلفي»** (back) — use realistic-style generated imagery with the background baked into the image. These are generated pictures in a realistic style, **not real photographs** of people.
+- **Images:** every exercise and every muscle group uses realistic-style generated imagery. The two body figures on the muscles screen — labelled **«الجزء الأمامي»** (front) and **«الجزء الخلفي»** (back) — are realistic-style generated figures on a transparent background, so they blend directly into the app background. These are generated pictures in a realistic style, **not real photographs** of people.
 
 ## Training plans
 
@@ -125,4 +134,7 @@ app/src/androidTest/ # Instrumented tests
 
 ## Author
 
-Built by Ebrahem Elmetwaly.
+Built by **Ebrahem Elmetwaly**.
+
+- GitHub: [github.com/ebrahemelmetwaly](https://github.com/ebrahemelmetwaly)
+- LinkedIn: [linkedin.com/in/ebrahem-elmetwaly-27999132a](https://www.linkedin.com/in/ebrahem-elmetwaly-27999132a/)
