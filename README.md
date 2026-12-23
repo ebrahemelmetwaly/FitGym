@@ -1,9 +1,8 @@
-# FitGym v3.0
+# FitGym
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
 [![Android API 24+](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
-[![Version 3.0](https://img.shields.io/badge/version-3.0-FFC400)](https://github.com/ebrahemelmetwaly/FitGym)
 
 FitGym is an Arabic-first Android fitness app built with **Kotlin** and **Jetpack Compose** (Material 3, dark theme, RTL). It has a 48-exercise library across 6 muscle groups, 5 ready-made training plans with their own training days, a customizable "today's workout" with sets/reps/weights and a rest timer, statistics, full session history, favorites, a profile/settings screen, workout reminders, and JSON backup export/import. Everything is stored locally on the device — no account and no server.
 
